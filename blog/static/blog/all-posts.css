@@ -1,0 +1,82 @@
+#all-posts {
+  margin: 7rem auto 3rem auto;
+  width: 90%;
+  max-width: 60rem;
+}
+
+#all-posts h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #262626;
+  margin-bottom: 3rem;
+}
+
+#all-posts > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.5rem;
+}
+
+#all-posts > ul > li {
+  display: flex;
+}
+
+.post {
+  width: 100%;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post:hover,
+.post:active {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+}
+
+.post a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+  text-decoration: none;
+  color: #262626;
+  padding: 1.5rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.post a:hover,
+.post a:active {
+  background-color: #390281;
+  color: white;
+}
+
+.post img {
+  width: 6rem;
+  height: 6rem;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  flex-shrink: 0;
+}
+
+.post_content {
+  width: 100%;
+}
+
+.post_content h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.post_content p {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}

@@ -1,0 +1,15 @@
+
+
+        <li>
+            <article class="post">
+                <a href="{%url 'post-detail-page' posted.slug %}">
+                    <img src="{{posted.image.url}}" alt="mountain hiking">
+                    <div class="post_content">
+                        <h3>{{posted.title}}</h3>
+                        <p> {{posted.content}}</p>
+                    </div>
+
+                </a>
+
+            </article>
+        </li>

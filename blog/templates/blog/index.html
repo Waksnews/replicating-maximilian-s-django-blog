@@ -1,0 +1,45 @@
+{%extends 'base.html'%}
+{%load static%}
+{%block title %}
+My blog
+{%endblock%}
+
+{%block css_file%}
+<link rel="stylesheet" href="{%static 'blog/index.css'%}">
+{%endblock %}
+
+
+{%block content%}
+
+<section id="welcome">
+    <header>
+        <img src="{%static 'images/sited.jpeg'%}" alt="WAKOSTECH">
+    </header>
+
+    <p>Hi, I am Wako and i love to blog about tech and the world</p>
+
+</section>
+
+<section id="latest-posts">
+    <h2>My latest thoughts</h2>
+
+    <ul>
+        {%for posted in posts%}
+        
+        {%include 'includes/post.html'%}
+
+        {%endfor%}
+
+    </ul>
+
+</section>
+
+<section id="about">
+    <h2>What i do</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi ipsa ea neque ipsam, in vero, nulla eius ducimus vitae, nam numquam? Omnis, ratione. Similique magnam rem adipisci porro iure cupiditate?
+    Magni sit quibusdam necessitatibus velit pariatur iste deleniti tempore aspernatur minima blanditiis veritatis, corrupti labore, repellendus accusamus asperiores iusto quaerat odit aliquam. Molestias culpa autem eligendi praesentium eius? Vero, odio.</p>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quis aliquid tenetur omnis et ex cupiditate soluta quasi iusto debitis provident ipsa esse iure eius, quam exercitationem rem minus distinctio accusamus.
+    Voluptate, atque? Illum vero excepturi et, voluptatum aliquid at ad dolorum! Ea explicabo eius ipsa sed perspiciatis numquam, quibusdam, necessitatibus quos optio dicta a exercitationem ut esse neque, odit recusandae.</p>
+</section>
+
+{%endblock%}
